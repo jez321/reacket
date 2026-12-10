@@ -61,6 +61,9 @@
     "rollup-plugin-postcss": "^4.0.2",
     "sass": "^1.109.0"
   },
+  "overrides": {
+    "cheerio": "1.0.0-rc.12"
+  },
   "files": [
     "dist"
   ]
